@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A small journey for us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --rose: #ffc4d9;
+      --beige: #fdf5e6;
+      --white: #ffffff;
+      --text-dark: #4a4a4a;
+      --error: #e74c3c;
+    }
+    
+    /* Animated breathing background */
+    body {
+      margin: 0; padding: 0; height: 100vh; overflow: hidden;
+      display: flex; justify-content: center; align-items: center;
+      background: linear-gradient(-45deg, #ffc4d9, #fdf5e6, #ffd1e3, #fff0f5);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      font-family: 'Quicksand', sans-serif; color: var(--text-dark);
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Floating background hearts */
+    .bg-heart {
+      position: absolute; color: rgba(255, 105, 180, 0.4);
+      font-size: 24px; z-index: 0; pointer-events: none;
+      animation: floatUp linear forwards;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(100vh) scale(0.5) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.5) rotate(360deg); opacity: 0; }
+    }
+
+    /* Main App Card */
+    .app-container {
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 40px; border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(255, 105, 180, 0.2);
+      text-align: center; max-width: 400px; width: 90%;
+      z-index: 10; backdrop-filter: blur(10px);
+      transition: all 0.5s ease-in-out;
+    }
+    
+    /* Fade animations for step transitions */
+    .fade-out { opacity: 0; transform: scale(0.95); }
+    .fade-in { animation: fadeInScale 0.6s forwards; }
+    @keyframes fadeInScale {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    h1 { font-family: 'Pacifico', cursive; color: #d85a8a; margin-bottom: 20px; font-size: 2.2rem; }
+    p.hint { font-size: 1.2rem; margin-bottom: 20px; font-style: italic; color: #666; }
+    .progress { font-size: 0.9rem; color: #aaa; margin-bottom: 15px; letter-spacing: 2px; }
+    
+    input {
+      width: 80%; padding: 15px; margin-bottom: 15px;
+      border: 2px solid #ffb6c1; border-radius: 12px;
+      font-family: 'Quicksand', sans-serif; font-size: 1.1rem;
+      text-align: center; outline: none; transition: all 0.3s;
+      background: rgba(255,255,255,0.9);
+    }
+    input:focus { border-color: #d85a8a; box-shadow: 0 0 10px rgba(216, 90, 138, 0.2); transform: scale(1.02); }Un problème est survenu lors de la réponse à votre question. Veuillez réessayer plus tard.
